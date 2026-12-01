@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortBan</string>
+    <string name="accessibility_service_description">ShortBan: Kısa video akışlarını (YouTube Shorts, Instagram Reels, TikTok) ve toksik yorum pencerelerini anında algılayıp kapatmak için yalnızca cihaz üzerinde çalışır. Hiçbir veri kaydedilmez ya da iletilmez.</string>
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_blocking">Engelleme</string>
+    <string name="tab_security">Güvenlik</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="title_blocked">ENGELLENEN</string>
+    <string name="desc_blocked">Kısa video engellendi</string>
+    <string name="title_time_saved">SÜRE KAZANCI</string>
+    <string name="desc_time_saved">Tahmini zaman tasarrufu</string>
+    <string name="widget_blocked_videos">Engellenen Video</string>
+    <string name="widget_time_saved_badge">SÜRE KAZANCI</string>
+    <string name="widget_time_saved_label">Kazanılan Süre</string>
+    <string name="title_protection_active">Koruma Aktif</string>
+    <string name="title_protection_paused">Koruma Duraklatıldı</string>
+    <string name="title_service_required">Servis Gerekli</string>
+    <string name="title_break_active">Mola Verildi</string>
+    <string name="rules_instagram">INSTAGRAM KURALLARI</string>
+    <string name="rules_youtube">YOUTUBE KURALLARI</string>
+    <string name="rules_tiktok">TIKTOK KURALLARI</string>
+    <string name="action_block_reels">Reels Akışını Engelle</string>
+    <string name="action_block_shorts">Shorts Akışını Engelle</string>
+    <string name="action_block_tiktok">Ana Akışı Engelle</string>
+    <string name="action_comments_shield">Yorumları Kapat</string>
+    <string name="action_single_dm">DM Tek-Video İzni</string>
+    <string name="btn_cancel">Vazgeç</string>
+    <string name="btn_ok">Tamam</string>
+    <string name="btn_done">Tamamdır</string>
+    <string name="btn_close">Kapat</string>
+</resources>

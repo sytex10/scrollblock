@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortBan</string>
+    <string name="accessibility_service_description">ShortBan: Operates strictly on-device to instantly detect and redirect short video feeds (YouTube Shorts, Instagram Reels, TikTok) and toxic comment windows. No screen contents or personal data are ever recorded or transmitted.</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_blocking">Blocking</string>
+    <string name="tab_security">Security</string>
+    <string name="tab_settings">Settings</string>
+    <string name="title_blocked">BLOCKED</string>
+    <string name="desc_blocked">Short videos blocked</string>
+    <string name="title_time_saved">TIME SAVED</string>
+    <string name="desc_time_saved">Estimated time saved</string>
+    <string name="widget_blocked_videos">Blocked Videos</string>
+    <string name="widget_time_saved_badge">TIME SAVED</string>
+    <string name="widget_time_saved_label">Time Saved</string>
+    <string name="title_protection_active">Protection Active</string>
+    <string name="title_protection_paused">Protection Paused</string>
+    <string name="title_service_required">Service Required</string>
+    <string name="title_break_active">Break Active</string>
+    <string name="rules_instagram">INSTAGRAM RULES</string>
+    <string name="rules_youtube">YOUTUBE RULES</string>
+    <string name="rules_tiktok">TIKTOK RULES</string>
+    <string name="action_block_reels">Block Reels Feed</string>
+    <string name="action_block_shorts">Block Shorts Feed</string>
+    <string name="action_block_tiktok">Block Main Feed</string>
+    <string name="action_comments_shield">Block Comments</string>
+    <string name="action_single_dm">Single DM Video Permission</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_close">Close</string>
+</resources>

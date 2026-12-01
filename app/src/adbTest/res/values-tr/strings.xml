@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortBan ADB Test</string>
+    <string name="accessibility_service_description">[ADB Test] ShortBan: Üretim uygulamasını etkilemeden kablosuz ADB üzerinden kısa video ve yorum engelleyici testleri için izole servis.</string>
+</resources>

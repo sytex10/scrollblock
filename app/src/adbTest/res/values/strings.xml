@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortBan ADB Test</string>
+    <string name="accessibility_service_description">[ADB Test] ShortBan: Isolated test build running strictly on-device to verify short video and comment blocking without affecting production ShortBan.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortBan</string>
+    <string name="accessibility_service_description">ShortBan: Operates strictly on-device to instantly detect and redirect short video feeds (YouTube Shorts, Instagram Reels, TikTok) and toxic comment windows. No screen contents or personal data are ever recorded or transmitted.</string>
+    <string name="title_blocked">BLOCKED</string>
+    <string name="widget_blocked_videos">Blocked Videos</string>
+    <string name="widget_time_saved_badge">TIME SAVED</string>
+    <string name="widget_time_saved_label">Time Saved</string>
+</resources>
